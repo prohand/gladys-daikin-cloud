@@ -6,6 +6,10 @@ All notable changes to this integration are documented here. The format follows
 
 ## [Unreleased]
 
+## [4.5.4] - 2026-12-22
+
+- Maintenance release, no functional change.
+
 ## [4.5.3] - 2026-11-16
 
 - Maintenance release, no functional change.
@@ -260,7 +264,8 @@ First public release.
 
 - Publish min/max on the On/Off feature, and warn to save before connecting
 
-[Unreleased]: https://github.com/prohand/gladys-daikin-cloud/compare/v4.5.3...HEAD
+[Unreleased]: https://github.com/prohand/gladys-daikin-cloud/compare/v4.5.4...HEAD
+[4.5.4]: https://github.com/prohand/gladys-daikin-cloud/compare/v4.5.3...v4.5.4
 [4.5.3]: https://github.com/prohand/gladys-daikin-cloud/compare/v4.5.2...v4.5.3
 [4.5.2]: https://github.com/prohand/gladys-daikin-cloud/compare/v4.5.1...v4.5.2
 [4.5.1]: https://github.com/prohand/gladys-daikin-cloud/compare/v4.5.0...v4.5.1
